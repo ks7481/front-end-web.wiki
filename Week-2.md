@@ -20,14 +20,14 @@
         - The site mimics how people move through a physical store — aisle by aisle, which are grouped by category — but since it's a website, users aren't required to go through each "aisle."
             - Searching for something is like the online version of as asking an employee where something is.
 
-### User Testing #2 Notes
+### User Testing Notes
 
 - **Surprised me:** They browsed the main archive both by scrolling and by using the nav bar.
 - **Confused them:** Whether or not they should click into things.
 - **Different than expected:** They read through the full archive before clicking into the next pages for each entry.
 - **Wanted to explain:** I left the site more open ended in a way so that they could choose whether they wanted to explore things and how to explore them.
 
-### Navigation Scavenger Hunt
+### Navigation
 
 I found [fantasticman.com](https://www.fantasticman.com/) which has an index organized alphabetically. You can scroll through it normally, but it also has a wheel with the alphabet arranged in a circle that spins to bring your selected letter to the top, pointed at by an arrow. This stood out to me because typically with alphabetically ordered things you see a nav line with each letter being a link. Instead this used a circle which is the opposite of a line. It also stood out to me because it reminded me of a cipher wheel.
 
