@@ -7,6 +7,8 @@
     - When users went to the plant (which most did) they saw the hover and liked that it showed the word and a description of the plant.
 - Users knew to type in the box due to it looking like a typical text box and having example text.
 
+#### [CW Link](https://ks7481.github.io/front-end-web/week9/cw/)
+
 ### Reflection Prompts
 
 - The page teaches through the pot display.
@@ -34,3 +36,5 @@
     - There was some frustration at losing twice on a certain commission especially since both losses were for something different.
 - He liked the story at the end.
     - He had a positive reaction to the reveal of it being a ghost.
+
+### [HW Link](https://ks7481.github.io/front-end-web/week9/hw/)
