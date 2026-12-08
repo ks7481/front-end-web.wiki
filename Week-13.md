@@ -4,8 +4,8 @@
     - From prior work, I know remembering a visitor matters most for game-based experiences, because users expect their progress to carry over.
     - On other kinds of sites, remembering a visitor can be a fun extra, but only when users wouldn't necessarily expect it.
 - I preserved the content and each project's design.
-    - All content lives in `projects.json`, so updating a project, playground pin or contact detail happens in one place.
-    - Each project's identity is stored as a `data-theme` that the template swaps in. This keeps the desk frame consistent while the look changes.
+    - All content lives in projects.json, so updating a project, playground pin or contact detail happens in one place.
+    - Each project's identity is stored as a data-theme that the template swaps in. This keeps the desk frame consistent while the look changes.
 - I chose not to preserve anything from the visitor.
     - Because the project is front end only, I used a letter-style page with links instead of the contact form often seen on portfolios. The site doesn't receive or ask for anything from the visitor.
     - Things from the visitor's environment, like system preferences, are still respected and planned for in the code.
